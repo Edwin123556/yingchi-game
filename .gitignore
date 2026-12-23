@@ -1,0 +1,11 @@
+# 簽章與密碼不要上傳
+*.jks
+*.keystore
+.env
+
+android/out/
+android/fonts/
+android/icon_preview.png
+*.idsig
+node_modules/
+.DS_Store
